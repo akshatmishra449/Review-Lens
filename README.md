@@ -4,6 +4,15 @@ Review Lens is a website that checks reviews and predicts whether they are Compu
 
 **Note:** It only checks writing patterns. It cannot prove whether a review or product is fake or real.
 
+## Credits
+
+This is a team project, copied from the original repository: [Vansh-Saxena-09/Review-Lens](https://github.com/Vansh-Saxena-09/Review-Lens).
+
+Team members:
+- [Vansh Saxena](https://github.com/Vansh-Saxena-09)
+- [vatsal20001](https://github.com/vatsal20001)
+- [Akshat Mishra](https://github.com/akshatmishra449)
+
 ## Project Status
 
 The old website, model, and dataset were missing. A new model and Amazon product link checker have been added.
